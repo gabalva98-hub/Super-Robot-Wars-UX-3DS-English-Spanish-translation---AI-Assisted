@@ -1,117 +1,91 @@
 # Super Robot Wars UX — Traducción de fans al inglés y al español
 
-Traducción de fans gratuita y no oficial de **Super Robot Wars UX** para **Nintendo 3DS**, disponible en inglés y español latinoamericano. Presentada por **Gyasuke & Wakabayashy Workshop**.
+[English](README.md)
 
-La traducción se distribuye mediante un **parcheador HTML que funciona sin conexión**. Usa tu propia copia limpia y descifrada del juego japonés.
+Traducción de fans no oficial y gratuita al inglés y al español latinoamericano de **Super Robot Wars UX** para **Nintendo 3DS**, presentada por **Gyasuke**.
 
-**Versión pública del juego base** — 0.8.0 
-**Versión experimental con parcheo opcional del DLC** — B057G26  
-**Última actualización del README** — 13 de noviembre de 2026  
-**Idiomas** — Inglés y español latinoamericano, con **interfaz del juego en inglés en ambas versiones**.
+**Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) en la traducción, la revisión editorial y terminológica, la modificación del juego y el desarrollo de herramientas. Se informa del uso de IA por transparencia. La traducción continúa en revisión, y las pruebas y comentarios de la comunidad ayudan a identificar y corregir errores.
 
-## Cambios en B057G26
+La traducción se distribuye mediante un **parcheador HTML sin conexión**. No se incluyen el juego ni el DLC: debes proporcionar tus propios archivos japoneses originales y descifrados.
 
-- Fei-Yen HD ahora usa **Fei** como nombre corto. Se tradujeron los dos rótulos de nombre de Hallelujah en combate.
-- Los rótulos de habilidades y sus descripciones usan **Cont. Action** y **Concentration**. Esta versión incorpora también el cambio de **Hot Blood** a **Valor** de G25.
-- Se tradujeron más nombres de rutas en el aviso de intermisión, incluido **Byston Well**, además del encabezado de la bonificación de Shoko y los avisos de compra y canje del DLC.
-- Se tradujeron rótulos y ayudas de los editores de nombres de pilotos y unidades. Se ajustó el editor para separar **Agnes Berge** en sus dos campos y conservar **Arnie** como apodo.
+**Versión:** 0.8.1  
+**Lanzamiento:** parche público del juego base; B057G26 es una versión experimental independiente con parcheo opcional del DLC  
+**Edición compatible:** edición japonesa original de Nintendo 3DS — **0004000000078A00**  
+**Idiomas de traducción:** inglés y español latinoamericano  
+**Interfaz del juego:** inglés en ambas versiones.
 
-## Contenido
+**Archivo requerido:** imagen japonesa original, sin modificar y descifrada en formato CIA, CXI, CCI o 3DS. El CIA japonés v0 es el formato más probado. Para el DLC opcional, proporciona un CIA japonés descifrado independiente.
+**IMPORTANTE: usa el juego base japonés original y sin modificar. La CIA v0 descifrada es la entrada más probada. No apliques el parche a una CIA de actualización oficial ni uses una actualización del juego instalada con la traducción: la compatibilidad con actualizaciones oficiales no se ha verificado. El DLC opcional es independiente y no es una actualización del juego.**
 
-- Historia y diálogos de combate traducidos al inglés y al español latinoamericano. La voz de los personajes, la terminología, los nombres y la distribución del texto siguen en revisión.
-- Los diálogos traducidos pueden superar la longitud en bytes del original japonés. Se pueden ampliar y redistribuir siempre que respeten el espacio del cuadro de texto y los límites de almacenamiento del juego.
-- Menús, comandos, mensajes del sistema y demás textos de interfaz en inglés para ambas versiones.
-- Gráficos tácticos y de combate, tarjetas narrativas y otros elementos visuales traducidos y revisados.
-- **244 rótulos de ubicación revisados**. Se recuperó la información del lugar y la sala, separados por `/`. Se abrevian los descriptores comunes cuando conviene y se conservan los nombres distintivos.
-- Tarjetas narrativas corregidas, incluidas las introducciones de las partes 2 y 3. El texto se distribuyó según los fragmentos animados del juego.
-- Tarjeta del capítulo final corregida en ambos idiomas. Se restauró el texto negro sobre fondo blanco.
-- Logotipo del título, avisos de derechos de autor de las series al arrancar, gráficos de habilidades de combate, bonificaciones, rótulos de ruta y comandos revisados, incluido E-Wave.
-- Correcciones acumuladas de nombres y terminología, con comprobaciones de términos compartidos con Super Robot Wars BX y ajustes a los nombres de habilidades de piloto, como Resolve y Predict.
-- Mejoras del parcheador en Android para la lectura de archivos, el cálculo de IVFC y el procesamiento de los datos de traducción.
-- Correcciones acumuladas a partir de pruebas en emulador y reportes en consolas Nintendo 3DS.
-- **Parcheo sin conexión**. El navegador procesa el archivo del juego localmente.
+
+## Qué incluye
+
+- Diálogos de historia y combate bilingües, con revisión contextual de las voces de los personajes, nombres y terminología.
+- Diálogos ampliados sin depender de la cantidad original de bytes de la línea japonesa; siguen aplicándose límites de pantalla y almacenamiento.
+- Menús, mensajes del sistema, comandos y nombres en inglés compartidos por ambas traducciones.
+- Gráficos tácticos y narrativos, efectos de combate, títulos de capítulos y gráficos de inicio localizados; ajustes en la distribución de fragmentos animados.
+- 244 rótulos de ubicación revisados, con información de lugar y habitación separada por `/` cuando corresponde.
+- Terminología revisada, incluyendo Resolve, Predict y E-Wave, con comprobaciones compartidas con BX.
+- Procesamiento sin conexión y mejoras de lectura de archivos, cálculo IVFC y procesamiento de datos en Android.
+
+## Novedades de la versión experimental B057G26
+
+- Fei como nombre corto de Fei-Yen HD y ambos rótulos de combate de Hallelujah.
+- Textos de habilidades Cont. Action y Concentration; se conserva el cambio anterior de Hot Blood a Valor.
+- Más nombres de rutas en intermission, encabezado de bono de Shoko y mensajes de compra y canje de DLC.
+- Editores de nombres de pilotos y unidades traducidos, con campos separados para Agnes Berge y el apodo Arnie.
+
+Estos cambios experimentales necesitan más pruebas de juego y no implican que todas las correcciones estén verificadas en el lanzamiento público 0.8.1.
 
 ## Instalación
 
-1. Haz una **copia de seguridad** del juego japonés original y de tus partidas guardadas.
-2. Descarga y extrae el ZIP del parcheador HTML.
-3. Abre el archivo `.html` en un navegador compatible y actualizado en tu computadora o dispositivo Android. Los archivos grandes requieren suficiente almacenamiento libre y memoria.
-4. En el campo del juego base, selecciona tu copia **limpia, sin modificar y descifrada de Super Robot Wars UX en japonés** (`.cia`, `.cxi`, `.cci` o `.3ds`). La CIA japonesa v0 descifrada es la que más se ha probado. Los demás formatos admitidos pueden requerir más pruebas. Para la CIA del DLC, usa el campo **DLC de UX** en B057G26.
-5. Elige **English** o **Español latinoamericano**. Los menús y la interfaz del juego se muestran en inglés con cualquiera de las dos opciones.
-6. Si quieres comprobar el archivo de origen, pulsa **Comprobar archivos** (**Check files**). Luego pulsa **Reconstruir juego traducido** (**Rebuild translated game**) y guarda el archivo generado.
-7. Ejecuta el juego reconstruido en un emulador compatible o en tu Nintendo 3DS. Guarda una copia de seguridad de tus partidas antes de probarlo.
+1. Haz una copia de seguridad del juego japonés original y de tus partidas.
+2. Extrae el ZIP del parcheador HTML descargado y abre el HTML en un navegador compatible y actualizado de computadora o Android.
+3. Selecciona la imagen original, limpia y descifrada de UX (`.cia`, `.cxi`, `.cci` o `.3ds`).
+4. Elige **English** o **Español latinoamericano**. La interfaz del juego permanece en inglés en ambos casos.
+5. Usa **Check files** si deseas comprobar los archivos y luego **Rebuild translated game**. Mantén el navegador abierto y dispone de suficiente memoria y almacenamiento.
+6. Abre el juego reconstruido en un emulador compatible o en una Nintendo 3DS con una configuración compatible.
 
-**Importante.** Parte siempre del **juego japonés original descifrado**. Cada versión es acumulativa y se aplica directamente sobre el original.
+**Importante:** empieza siempre con el juego japonés original y descifrado. Los lanzamientos son acumulativos. La ampliación de ubicaciones requiere reconstruir el juego completo; este parcheador no genera un ZIP independiente de LayeredFS.
 
-### Parcheador y archivo de salida
+### Parcheo opcional del DLC (B057G26, experimental)
 
-El parcheador comprueba que los datos del juego sean compatibles y legibles. Requiere una copia descifrada.
+Selecciona tu CIA japonés de DLC limpio y descifrado (ID `0004008C00078A00`), usa **Patch DLC CIA**, guarda el resultado e instálalo por separado. No se admiten DLC cifrados, incompletos ni previamente traducidos. La cobertura heredada incluye 48 entradas del catálogo y 138 objetivos en inglés de 47 misiones; los títulos de puzles conservan su prefijo japonés y Campaign Map 9 permanece en japonés. El catálogo y los objetivos están en inglés para ambas traducciones.
 
-Los rótulos de ubicación ampliados requieren **reconstruir el juego completo**. Usa **Reconstruir juego traducido** (**Rebuild translated game**) para generar el archivo de esta versión. La opción de generar un ZIP de Luma/LayeredFS está deshabilitada en esta versión.
+La reconstrucción de B057G24 se probó con un CIA de DLC descifrado en PC y restaura el orden de las misiones cuando corresponde; la instalación y el juego aún requieren pruebas. Conserva la región y el idioma japoneses. Si Get DLC produce un error de conexión, reinicia UX antes de abrir las estadísticas de unidad; el bloqueo histórico de esa secuencia no está confirmado como resuelto.
 
-### Parcheo opcional del DLC (experimental en B057G26)
+## Compatibilidad y pruebas
 
-Selecciona tu propia CIA limpia y descifrada del DLC japonés de UX (Title ID `0004008C00078A00`), pulsa **Parchear CIA del DLC** y guarda el archivo generado. Instala esa CIA por separado del juego traducido. Usa una copia completa, descifrada y sin traducir del DLC.
+Marl completó una partida de una versión anterior eligiendo siempre la segunda opción de ruta. Las pruebas en Nintendo 3DS real confirmaron la traducción y la ampliación de ubicaciones en las escenas comprobadas. La narración de la Parte 3 y los gráficos del capítulo final recibieron comprobaciones específicas en ambos idiomas. B057G26 superó verificaciones de sintaxis y reconstrucción de recursos, incluyendo el ejecutable y los datos de ubicaciones; quedan pendientes la reconstrucción completa y las pruebas de las nuevas correcciones dentro del juego.
 
-Esta opción conserva el trabajo de V7, con 48 entradas del catálogo y 138 textos de objetivos en inglés distribuidos en 47 misiones. Los títulos de Puzzle mantienen su prefijo japonés para que el juego reconozca su categoría. El mapa de campaña 9 sigue en japonés. El catálogo y los objetivos del DLC se muestran en inglés con cualquiera de los dos idiomas del juego base.
-
-La reconstrucción del DLC incorporada en B057G24 se probó con una CIA real del DLC descifrada en PC cuyas misiones estaban ordenadas por nombre de archivo. El parcheador reconoce ese orden y restaura el orden de las misiones al reconstruir la CIA. **Queda pendiente probar la instalación y el DLC durante el juego.** Configura tanto el juego como el DLC con región Japón e idioma japonés, tal como requirieron las pruebas anteriores en consola. Si al abrir **Get DLC** aparece un error de conexión, cierra y vuelve a abrir UX antes de consultar las estadísticas de las unidades. El cierre inesperado que ocurría después de esa secuencia sigue pendiente de resolver.
-
-## Pruebas y estado del proyecto
-
-**B057G22 es la versión del juego base de la edición pública 0.8.0. B057G26 es la versión de prueba acumulativa más reciente.**
-
-### Pruebas de juego
-
-**El tester Marl completó una partida de principio a fin eligiendo siempre la segunda opción en cada bifurcación de ruta.** Esa partida cubrió la secuencia de rutas elegida. Quedan rutas alternativas y escenas opcionales por verificar.
-
-La traducción y el sistema ampliado de rótulos de ubicación también funcionaron en una Nintendo 3DS real. Los rótulos de lugar y sala con `/` se mostraron correctamente en las escenas comprobadas.
-
-### Validación de la versión actual
-
-La narración corregida de la parte 3 se comprobó en emulador en inglés y español. La corrección de la tarjeta del capítulo final que se añadió en G22 pasó las pruebas de reconstrucción de textura y la inspección visual en ambos idiomas. En B057G26 se verificaron la sintaxis de JavaScript, la reconstrucción de los recursos modificados en ambos idiomas, la aplicación del parche del ejecutable y la ampliación de las ubicaciones. Quedan pendientes una reconstrucción completa y la comprobación en juego de las nuevas correcciones, incluido el editor de nombres.
-
-Continúan las pruebas de rutas alternativas, escenas opcionales, combinaciones de combate, emuladores y configuraciones de consola. La partida completa documenta el recorrido de Marl. La cobertura del resto del contenido y la validación de correcciones posteriores se comprueban por separado.
+El japonés original es la referencia de significado y contexto. Se consultan la terminología oficial y Akurasu como referencias. No se importan automáticamente traducciones externas. Las verificaciones automáticas no sustituyen la revisión editorial ni las pruebas de juego.
 
 ## Limitaciones conocidas y reportes de errores
 
-- Algunos **indicadores de acciones de combate** pequeños siguen en japonés, sobre todo ciertos símbolos de la pantalla de pronóstico de combate. Son elementos gráficos que se investigan aparte de los textos de interfaz ya traducidos.
-- Otras tarjetas narrativas, rótulos largos y elementos de interfaz todavía pueden requerir ajustes de alineación o recorte.
-- Algunas escenas opcionales, variantes de ruta y secciones avanzadas siguen pendientes de una revisión exhaustiva. Pueden aparecer textos sin traducir, inconsistencias terminológicas, problemas de diseño o errores propios de ciertas configuraciones.
-- La traducción sigue en revisión editorial y visual. Cada texto e imagen requiere su propia revisión aunque el parche se genere correctamente.
+- Algunos indicadores pequeños de predicción de combate pueden seguir en japonés; ciertos gráficos narrativos, nombres y rótulos requieren más ajustes de alineación o recorte.
+- No se han comprobado exhaustivamente todas las rutas, escenas opcionales y combinaciones de final de juego.
+- El DLC es experimental. Las partidas antiguas pueden conservar nombres en caché; respalda tus datos antes de actualizar.
 
-Si encuentras un cierre inesperado, un gráfico sin traducir, una narración recortada, un término incorrecto u otro problema de interfaz, envía un reporte al equipo del proyecto. Si puedes, incluye lo siguiente.
-
-- La **versión del parche** y el idioma elegido (**EN/ES**).
-- La configuración de tu Nintendo 3DS o el nombre y la versión del emulador.
-- El **capítulo**, la ruta y los pasos exactos para reproducir el problema.
-- La última línea de diálogo visible, el gráfico afectado o el menú o pantalla donde ocurre.
-- Una captura o un video corto. Si el juego se cierra, adjunta el registro o volcado del error si lo tienes.
-
-Haz una copia de seguridad de tu partida antes de intentar reproducir un problema. **Excluye de los reportes las copias del juego protegidas por derechos de autor.**
+Al reportar un problema, indica versión, idioma, emulador o consola, capítulo y ruta, pantalla o diálogo afectado y pasos para reproducirlo. Las capturas, videos cortos y partidas pertinentes son útiles. **No incluyas ROM, DLC ni archivos de BIOS en los reportes.**
 
 ## Créditos
 
-- **Proyecto y presentación del parche** — Gyasuke & Wakabayashy Workshop
+**Presentación y coordinación del proyecto:** Gyasuke.
 
-### Testers
+- **Theoldnile** — pruebas y comentarios.
+- **Marl** — completó una partida eligiendo la segunda opción en cada división de rutas.
+- **Akurasu y terminología oficial de Super Robot Wars** — recursos de referencia.
 
-- **Theoldnile**
-- **Marl** — completó una partida eligiendo siempre la segunda opción en cada bifurcación.
+Gracias a todas las personas que prueban la traducción y reportan errores.
 
-Muchas gracias a quienes probaron el parche por su tiempo, dedicación, reportes detallados y comentarios. Su ayuda para detectar problemas de traducción, errores gráficos, fallas de diseño y errores específicos de consola es fundamental para mejorar el proyecto.
+## Distribución
 
-Gracias también a todas las personas que han reportado errores y apoyado la traducción.
+Esta es una **traducción de fans no oficial y sin fines comerciales**. No está afiliada ni respaldada por Bandai Namco ni por otros titulares de derechos. El juego, sus personajes, música y marcas pertenecen a sus respectivos propietarios.
 
-## Aviso legal y distribución
+**El parche es gratuito. No se debe vender ni colocar detrás de un muro de pago. Si pagaste por él, te estafaron; el proyecto no autoriza a nadie a cobrar por este parche.**
 
-Esta es una **traducción de fans no oficial y sin fines comerciales**. El proyecto es independiente de Bandai Namco y de los titulares de derechos originales y carece de su patrocinio o aval. El contenido original del juego, la música, las marcas y los personajes pertenecen a sus respectivos propietarios.
-
-**El parche es gratuito. Está prohibido venderlo o restringir su acceso mediante pago. Si pagaste por él, te estafaron. El proyecto no autoriza a nadie a cobrar por el parche.**
-
-La distribución se limita al parche y excluye la ROM, el DLC y la BIOS. Cada usuario es responsable de obtener y utilizar sus propios archivos del juego conforme a la legislación aplicable.
+No se distribuyen copias del juego, DLC ni archivos de BIOS. Debes aportar tus propios archivos originales.
 
 ---
 
-¡Gracias por jugar **Super Robot Wars UX** en inglés o español!
-
+¡Gracias por jugar Super Robot Wars UX en inglés o español!
