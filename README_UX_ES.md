@@ -8,6 +8,8 @@ Traducción de fans no oficial y gratuita al inglés y al español latinoamerica
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión**. No se incluyen el juego ni el DLC: debes proporcionar tus propios archivos japoneses originales y descifrados.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.8.1  
 **Lanzamiento:** parche público del juego base; B057G26 es una versión experimental independiente con parcheo opcional del DLC  
 **Edición compatible:** edición japonesa original de Nintendo 3DS — **0004000000078A00**  
