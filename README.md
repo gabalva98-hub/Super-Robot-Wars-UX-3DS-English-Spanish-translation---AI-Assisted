@@ -8,6 +8,8 @@ An unofficial, free English and Latin American Spanish fan translation of **Supe
 
 The translation is distributed through an **offline HTML patcher**. The game and DLC are not included: you must provide your own original decrypted Japanese game files.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** 0.8.1  
 **Release:** Public base-game patch; B057G26 is a separate experimental build with optional DLC patching  
 **Supported edition:** Original Japanese Nintendo 3DS release — **0004000000078A00**  
