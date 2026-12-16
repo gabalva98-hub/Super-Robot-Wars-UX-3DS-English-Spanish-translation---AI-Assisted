@@ -1,6 +1,6 @@
 # Super Robot Wars UX — Traducción de fans al inglés y al español
 
-[Descargar SRWUX_0.9.0_Patcher_EN_ES.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/raw/refs/heads/main/downloads/SRWUX_0.9.0_Patcher_EN_ES.zip)
+[Descargar SRWUX_0.9.0_Patcher_EN_ES.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/releases/download/0.9.0/SRWUX_0.9.0_Patcher_EN_ES.zip)
 
 [English](README.md)
 
