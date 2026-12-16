@@ -1,5 +1,7 @@
 # Super Robot Wars UX — Traducción de fans al inglés y al español
 
+[Descargar SRWUX_0.9.0_Patcher_EN_ES.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/raw/refs/heads/main/downloads/SRWUX_0.9.0_Patcher_EN_ES.zip)
+
 [English](README.md)
 
 Traducción de fans no oficial y gratuita al inglés y al español latinoamericano de **Super Robot Wars UX** para **Nintendo 3DS**, presentada por **Gyasuke**.
@@ -10,8 +12,8 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión**. No s
 
 **IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
 
-**Versión:** 0.8.1  
-**Lanzamiento:** parche público del juego base; B057G26 es una versión experimental independiente con parcheo opcional del DLC  
+**Versión:** 0.9.0  
+**Compilación** — B057G27 · DLC V8 · Vocal Auto 1 · 16 de diciembre de 2026  
 **Edición compatible:** edición japonesa original de Nintendo 3DS — **0004000000078A00**  
 **Idiomas de traducción:** inglés y español latinoamericano  
 **Interfaz del juego:** inglés en ambas versiones.
@@ -30,27 +32,44 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión**. No s
 - Terminología revisada, incluyendo Resolve, Predict y E-Wave, con comprobaciones compartidas con BX.
 - Procesamiento sin conexión y mejoras de lectura de archivos, cálculo IVFC y procesamiento de datos en Android.
 
-## Novedades de la versión experimental B057G26
+## Novedades de la versión 0.9.0
+
+- El mismo parcheador incluye la traducción, la música opcional y una herramienta independiente para el DLC.
+- Puedes reemplazar hasta 31 canciones. El parcheador genera el archivo de sonido desde tu juego y conserva las pistas que omitas.
+- El DLC V8 comprueba los archivos internos legibles y recalcula los hashes de salida. Admite diferencias en los metadatos de descifrado y misiones ordenadas por número o por nombre de archivo.
+
+### Correcciones anteriores incluidas desde B057G26
 
 - Fei como nombre corto de Fei-Yen HD y ambos rótulos de combate de Hallelujah.
 - Textos de habilidades Cont. Action y Concentration; se conserva el cambio anterior de Hot Blood a Valor.
 - Más nombres de rutas en intermission, encabezado de bono de Shoko y mensajes de compra y canje de DLC.
 - Editores de nombres de pilotos y unidades traducidos, con campos separados para Agnes Berge y el apodo Arnie.
 
-Estos cambios experimentales necesitan más pruebas de juego y no implican que todas las correcciones estén verificadas en el lanzamiento público 0.8.1.
+
 
 ## Instalación
 
 1. Haz una copia de seguridad del juego japonés original y de tus partidas.
-2. Extrae el ZIP del parcheador HTML descargado y abre el HTML en un navegador compatible y actualizado de computadora o Android.
+2. Extrae el ZIP `SRWUX_0.9.0_Patcher_EN_ES.zip` descargado y abre el HTML en un navegador compatible y actualizado de computadora o Android.
 3. Selecciona la imagen original, limpia y descifrada de UX (`.cia`, `.cxi`, `.cci` o `.3ds`).
-4. Elige **English** o **Español latinoamericano**. La interfaz del juego permanece en inglés en ambos casos.
+4. Elige **English** o **Español latinoamericano**. La interfaz del juego permanece en inglés en ambos casos. Si deseas personalizar la música, selecciona tus canciones en la sección 3 antes de reconstruir el juego.
 5. Usa **Check files** si deseas comprobar los archivos y luego **Rebuild translated game**. Mantén el navegador abierto y dispone de suficiente memoria y almacenamiento.
 6. Abre el juego reconstruido en un emulador compatible o en una Nintendo 3DS con una configuración compatible.
 
 **Importante:** empieza siempre con el juego japonés original y descifrado. Los lanzamientos son acumulativos. La ampliación de ubicaciones requiere reconstruir el juego completo; este parcheador no genera un ZIP independiente de LayeredFS.
 
-### Parcheo opcional del DLC (B057G26, experimental)
+## Música personalizada y DLC opcionales
+
+### Cómo preparar y aplicar la música
+
+[Tutorial completo](VOCAL_MUSIC.md) · [Lista de las 31 canciones](BGM_TRACKS.md)
+
+1. Busca las canciones que quieres reemplazar en la lista. Deja vacía la sección 3 para conservar toda la música original.
+2. Convierte tu MP3, WAV u OGG a BCSTM estéreo con [μ-wave](https://kazuki-4ys.github.io/web_apps/mu-wave/), el conversor recomendado. Ajusta el bucle de los temas que quieras repetir.
+3. Usa los nombres exactos de la lista, como `00.bcstm` para Fly, Dunbine. Omite `18.bcstm`.
+4. Selecciona las pistas sueltas o un ZIP en la sección 3 antes de reconstruir el juego. El parcheador actualiza automáticamente el archivo de sonido y conserva las pistas que omitas.
+
+### Parcheo opcional del DLC (V8, experimental)
 
 Selecciona tu CIA japonés de DLC limpio y descifrado (ID `0004008C00078A00`), usa **Patch DLC CIA**, guarda el resultado e instálalo por separado. No se admiten DLC cifrados, incompletos ni previamente traducidos. La cobertura heredada incluye 48 entradas del catálogo y 138 objetivos en inglés de 47 misiones; los títulos de puzles conservan su prefijo japonés y Campaign Map 9 permanece en japonés. El catálogo y los objetivos están en inglés para ambas traducciones.
 
@@ -58,7 +77,7 @@ La reconstrucción de B057G24 se probó con un CIA de DLC descifrado en PC y res
 
 ## Compatibilidad y pruebas
 
-Marl completó una partida de una versión anterior eligiendo siempre la segunda opción de ruta. Las pruebas en Nintendo 3DS real confirmaron la traducción y la ampliación de ubicaciones en las escenas comprobadas. La narración de la Parte 3 y los gráficos del capítulo final recibieron comprobaciones específicas en ambos idiomas. B057G26 superó verificaciones de sintaxis y reconstrucción de recursos, incluyendo el ejecutable y los datos de ubicaciones; quedan pendientes la reconstrucción completa y las pruebas de las nuevas correcciones dentro del juego.
+Marl completó una partida de una versión anterior eligiendo siempre la segunda opción de ruta. Las pruebas en Nintendo 3DS real confirmaron la traducción y la ampliación de ubicaciones en las escenas comprobadas. La narración de la Parte 3 y los gráficos del capítulo final recibieron comprobaciones específicas en ambos idiomas. Se completaron las dos reconstrucciones del CIA japonés v0, en inglés con una canción y en español con las 31. Se verificó el contenido de ambas salidas. El DLC V8 se probó con misiones simuladas. Falta comprobar la reproducción y el DLC dentro del juego.
 
 El japonés original es la referencia de significado y contexto. Se consultan la terminología oficial y Akurasu como referencias. No se importan automáticamente traducciones externas. Las verificaciones automáticas no sustituyen la revisión editorial ni las pruebas de juego.
 

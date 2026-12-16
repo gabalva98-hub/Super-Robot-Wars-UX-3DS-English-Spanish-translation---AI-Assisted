@@ -1,5 +1,7 @@
 # Super Robot Wars UX — English & Spanish Fan Translation
 
+[Download SRWUX_0.9.0_Patcher_EN_ES.zip](https://github.com/gabalva98-hub/Super-Robot-Wars-UX-3DS-English-Spanish-translation---AI-Assisted/raw/refs/heads/main/downloads/SRWUX_0.9.0_Patcher_EN_ES.zip)
+
 [Español](README_UX_ES.md)
 
 An unofficial, free English and Latin American Spanish fan translation of **Super Robot Wars UX** for **Nintendo 3DS**, presented by **Gyasuke**.
@@ -10,8 +12,8 @@ The translation is distributed through an **offline HTML patcher**. The game and
 
 **IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
 
-**Version:** 0.8.1  
-**Release:** Public base-game patch; B057G26 is a separate experimental build with optional DLC patching  
+**Version:** 0.9.0  
+**Build** — B057G27 · DLC V8 · Vocal Auto 1 · December 16, 2026  
 **Supported edition:** Original Japanese Nintendo 3DS release — **0004000000078A00**  
 **Translation languages:** English and Latin American Spanish  
 **Game interface:** English in both versions.
@@ -30,27 +32,44 @@ The translation is distributed through an **offline HTML patcher**. The game and
 - Revised terminology, including Resolve, Predict and E-Wave, and shared name checks with BX.
 - Offline processing and improvements to Android file reading, IVFC calculation and translation-data processing.
 
-## What's new in the experimental B057G26 build
+## Changes in 0.9.0
+
+- One offline patcher combines the base translation, optional music and separate DLC tool.
+- Add any of 31 tracks. The patcher builds the sound archive from your game and preserves tracks you skip.
+- DLC V8 checks readable internal content and rebuilds the output hashes. It accepts differences in decryption metadata and supports numeric and filename mission order.
+
+### Earlier fixes included from B057G26
 
 - Short name Fei for Fei-Yen HD and both combat name labels for Hallelujah.
 - Revised Cont. Action and Concentration skill text, retaining the earlier change from Hot Blood to Valor.
 - Additional intermission route labels, Shoko's bonus heading and DLC purchase/redemption prompts.
 - Localized pilot and unit name editors, including separate fields for Agnes Berge and the Arnie nickname.
 
-These test-build changes require further gameplay verification; they are not a claim that all fixes have been validated in the public 0.8.1 release.
+
 
 ## Installation
 
 1. Back up the original Japanese game and your save data.
-2. Extract the downloaded HTML patcher ZIP and open the HTML file in an up-to-date compatible desktop or Android browser.
+2. Extract the downloaded ZIP `SRWUX_0.9.0_Patcher_EN_ES.zip` and open the HTML file in an up-to-date compatible desktop or Android browser.
 3. Select the original, clean, decrypted Japanese UX game image (`.cia`, `.cxi`, `.cci`, or `.3ds`).
-4. Choose **English** or **Español latinoamericano**. The game interface remains English in both versions.
+4. Choose **English** or **Español latinoamericano**. The game interface remains English in both versions. For custom music, select your tracks in section 3 before rebuilding.
 5. Use **Check files** if desired, then **Rebuild translated game** and save the output. Allow enough memory and storage and keep the browser open.
 6. Use the rebuilt game in a compatible emulator or on a compatible Nintendo 3DS setup.
 
 **Important:** always start from the clean original decrypted game. Releases are cumulative. A full game rebuild is needed for expanded location data; this patcher does not produce a separate LayeredFS ZIP.
 
-### Optional DLC patching (B057G26, experimental)
+## Optional custom music and DLC
+
+### Preparing music and applying it
+
+[Full tutorial](VOCAL_MUSIC.md) · [All 31 filenames](BGM_TRACKS.md)
+
+1. Find the songs you want to replace in the list. Leave section 3 empty to keep the original soundtrack.
+2. Convert your MP3, WAV or OGG to stereo BCSTM with [μ-wave](https://kazuki-4ys.github.io/web_apps/mu-wave/), our recommended converter. Set loop points for repeating tracks.
+3. Use the exact filenames from the list, such as `00.bcstm` for Fly, Dunbine. Skip `18.bcstm`.
+4. Select the loose tracks or one ZIP in section 3 before rebuilding. The patcher updates the sound archive automatically and keeps all omitted tracks.
+
+### Optional DLC patching (V8, experimental)
 
 Select your own clean decrypted Japanese DLC CIA (title ID `0004008C00078A00`), choose **Patch DLC CIA**, save the output and install it separately. Encrypted, incomplete or already translated DLC is not supported. The inherited DLC coverage includes 48 catalog entries and 138 English objective texts across 47 missions; puzzle titles retain their Japanese prefix and Campaign Map 9 remains in Japanese. DLC catalog and objective text is English for both game languages.
 
@@ -58,7 +77,7 @@ The B057G24 rebuild was tested on a PC-decrypted DLC CIA and restores mission or
 
 ## Compatibility and testing
 
-Marl completed an earlier full playthrough, consistently choosing the second route option. Real Nintendo 3DS testing confirmed the underlying translation and expanded location labels in the tested scenes. Part 3 narration and final chapter graphics received targeted checks in both languages. B057G26 passed syntax and resource reconstruction checks, including executable and location data changes; full rebuild and in-game confirmation of the new fixes are still pending.
+Marl completed an earlier full playthrough, consistently choosing the second route option. Real Nintendo 3DS testing confirmed the underlying translation and expanded location labels in the tested scenes. Part 3 narration and final chapter graphics received targeted checks in both languages. Both CIA rebuilds completed with the Japanese v0 game, English with one track and Spanish with all 31. The outputs passed content checks. DLC V8 was tested with simulated mission sets. Playback and DLC gameplay still need verification.
 
 The Japanese game is the reference for meaning and context. Established official terminology and Akurasu are consulted as references. External translations are not automatically imported. Automated validation is not a substitute for editorial review and real gameplay.
 

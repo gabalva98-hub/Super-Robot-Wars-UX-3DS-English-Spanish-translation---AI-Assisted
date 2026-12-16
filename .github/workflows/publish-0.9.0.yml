@@ -1,0 +1,22 @@
+name: Publish 0.9.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-0.9.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish the patcher
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp downloads/SRWUX_0.9.0_Patcher_EN_ES.zip .
+          echo "cb38d12e98a7ab00ac370f571adb28d776956f2edc5282e507a53b6c01a7f6d8  SRWUX_0.9.0_Patcher_EN_ES.zip" | sha256sum -c -
+          unzip -t SRWUX_0.9.0_Patcher_EN_ES.zip
+          gh release create 0.9.0 SRWUX_0.9.0_Patcher_EN_ES.zip --target "$GITHUB_SHA" --title "UX 0.9.0" --notes "UX 0.9.0 — Optional BCSTM music and DLC V8 / Música BCSTM opcional y DLC V8. EN / ES. See README for instructions. Consulta el README para ver las instrucciones." --latest
