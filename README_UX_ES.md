@@ -26,11 +26,21 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión**. No s
 
 ## Capturas de pantalla
 
+**Nota sobre las fuentes:** Los defectos de visualización de las fuentes que a veces se observan en emuladores de 3DS se deben al renderizado del emulador, no al parche de traducción. En una Nintendo 3DS real, las fuentes se muestran correctamente en las pantallas probadas.
+
 Capturas reales de la versión 0.9.0 ejecutada en Azahar 2126.2 a resolución nativa.
 
 | Pantalla de título | Historia en inglés | Historia en español latinoamericano |
 | --- | --- | --- |
 | ![Pantalla de título](screenshots/title.png) | ![Diálogo en inglés](screenshots/story-en.png) | ![Diálogo en español](screenshots/story-es.png) |
+
+### Nintendo 3DS real
+
+Capturas proporcionadas desde una consola física, con diálogos en español latinoamericano y la interfaz en inglés.
+
+| Diálogo de historia | Diálogo de combate | Intermisión |
+| --- | --- | --- |
+| ![Diálogo de historia en hardware real](screenshots/hardware-story-es.webp) | ![Diálogo de combate en hardware real](screenshots/hardware-battle-es.webp) | ![Intermisión en hardware real](screenshots/hardware-intermission.webp) |
 
 ## Qué incluye
 

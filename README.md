@@ -26,11 +26,21 @@ The translation is distributed through an **offline HTML patcher**. The game and
 
 ## Screenshots
 
+**Font rendering note:** The font rendering artifacts sometimes visible in 3DS emulators are caused by the emulator's rendering, not by the translation patch. On real Nintendo 3DS hardware, the fonts display correctly in the tested screens.
+
 Actual screenshots of version 0.9.0 running in Azahar 2126.2 at native resolution.
 
 | Title screen | English story | Latin American Spanish story |
 | --- | --- | --- |
 | ![Title screen](screenshots/title.png) | ![English story dialogue](screenshots/story-en.png) | ![Spanish story dialogue](screenshots/story-es.png) |
+
+### Real Nintendo 3DS hardware
+
+Screenshots provided from a physical console, showing Latin American Spanish dialogue and the English interface.
+
+| Story dialogue | Battle dialogue | Intermission |
+| --- | --- | --- |
+| ![Story dialogue on real hardware](screenshots/hardware-story-es.webp) | ![Battle dialogue on real hardware](screenshots/hardware-battle-es.webp) | ![Intermission on real hardware](screenshots/hardware-intermission.webp) |
 
 ## What's included
 
