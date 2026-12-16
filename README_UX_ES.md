@@ -24,6 +24,14 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión**. No s
 **IMPORTANTE: usa el juego base japonés original y sin modificar. La CIA v0 descifrada es la entrada más probada. No apliques el parche a una CIA de actualización oficial ni uses una actualización del juego instalada con la traducción: la compatibilidad con actualizaciones oficiales no se ha verificado. El DLC opcional es independiente y no es una actualización del juego.**
 
 
+## Capturas de pantalla
+
+Capturas reales de la versión 0.9.0 ejecutada en Azahar 2126.2 a resolución nativa.
+
+| Pantalla de título | Historia en inglés | Historia en español latinoamericano |
+| --- | --- | --- |
+| ![Pantalla de título](screenshots/title.png) | ![Diálogo en inglés](screenshots/story-en.png) | ![Diálogo en español](screenshots/story-es.png) |
+
 ## Qué incluye
 
 - Diálogos de historia y combate bilingües, con revisión contextual de las voces de los personajes, nombres y terminología.

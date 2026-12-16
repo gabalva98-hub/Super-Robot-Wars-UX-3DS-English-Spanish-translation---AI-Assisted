@@ -24,6 +24,14 @@ The translation is distributed through an **offline HTML patcher**. The game and
 **IMPORTANT: Use the original, unmodified Japanese base game. The decrypted v0 CIA is the best-tested input. Do not apply the patch to an official update CIA or use an installed game update with the translation: compatibility with official game updates has not been verified. The optional DLC is separate and is not a game update.**
 
 
+## Screenshots
+
+Actual screenshots of version 0.9.0 running in Azahar 2126.2 at native resolution.
+
+| Title screen | English story | Latin American Spanish story |
+| --- | --- | --- |
+| ![Title screen](screenshots/title.png) | ![English story dialogue](screenshots/story-en.png) | ![Spanish story dialogue](screenshots/story-es.png) |
+
 ## What's included
 
 - Bilingual story and battle dialogue, with ongoing contextual review of character voices, names and terminology.
